@@ -1,0 +1,55 @@
+﻿Starting Simulation with Seed: 10, Population: 100000
+Starting Phase 2 Simulation: 100000 agents.
+Simulation complete.
+     step             phase  market  survival_rate     avg_wealth  wealth_gini
+115   116     Career (Late)  NORMAL            1.0  687784.259948     0.881067
+116   117     Career (Late)  NORMAL            1.0  688727.409948     0.879689
+117   118     Career (Late)    BOOM            1.0  689792.829948     0.878488
+118   119  Decline & Crisis    BOOM            1.0  689123.489948     0.878264
+119   120     Career (Late)  NORMAL            1.0  690065.589948     0.876903
+Results saved to simulation_results_seed_10.csv
+Agent data saved to simulation_results_seed_10_agents.csv
+Starting Simulation with Seed: 20, Population: 100000
+Starting Phase 2 Simulation: 100000 agents.
+Simulation complete.
+     step             phase  ...     avg_wealth  wealth_gini
+115   116  Decline & Crisis  ...  736423.537297     0.888956
+116   117     Career (Late)  ...  737371.027297     0.887648
+117   118  Decline & Crisis  ...  736702.347297     0.887437
+118   119  Decline & Crisis  ...  736033.287297     0.887226
+119   120     Career (Late)  ...  736758.307297     0.886002
+
+[5 rows x 6 columns]
+Results saved to simulation_results_seed_20.csv
+Agent data saved to simulation_results_seed_20_agents.csv
+Starting Simulation with Seed: 30, Population: 100000
+Starting Phase 2 Simulation: 100000 agents.
+Simulation complete.
+     step             phase  market  survival_rate     avg_wealth  wealth_gini
+115   116  Decline & Crisis  NORMAL            1.0  744361.093624     0.885008
+116   117     Career (Late)  NORMAL            1.0  745303.573624     0.883731
+117   118  Decline & Crisis  NORMAL            1.0  744628.663624     0.883526
+118   119     Career (Late)  NORMAL            1.0  745567.173624     0.882263
+119   120     Career (Late)  NORMAL            1.0  746510.373624     0.880997
+Results saved to simulation_results_seed_30.csv
+Agent data saved to simulation_results_seed_30_agents.csv
+Running massive scale simulation: 100000 agents across 3 seeds.
+
+--- Running Seed 10 ---
+Loaded 100000 agents from seed 10
+
+--- Running Seed 20 ---
+Loaded 100000 agents from seed 20
+
+--- Running Seed 30 ---
+Loaded 100000 agents from seed 30
+
+Total agents in combined dataset: 300000
+========================================
+AGGREGATED SIMULATION DATA (N=300000)
+Top 1%: 48.3%
+Next 11%: 47.7%
+Next 33%: 4.5%
+Bottom 55%: -0.5%
+========================================
+Successfully generated mega_simulation_wealth_groups.png

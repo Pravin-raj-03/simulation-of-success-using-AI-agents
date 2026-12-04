@@ -1,0 +1,14 @@
+﻿========================================
+REAL-WORLD DATA (2020)
+Top 1%: 46%
+Next 11%: 39%
+Next 33%: 14%
+Bottom 55%: 1%
+========================================
+SIMULATION DATA
+Top 1%: 2.9%
+Next 11%: 18.8%
+Next 33%: 47.0%
+Bottom 55%: 31.3%
+========================================
+Successfully generated simulation_wealth_groups.png

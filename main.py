@@ -1,6 +1,7 @@
 import argparse
 import sys
 import os
+import pandas as pd
 
 # Ensure src is in python path
 sys.path.append(os.path.join(os.path.dirname(__file__), 'src'))
@@ -27,6 +28,19 @@ def main():
     output_file = f"simulation_results_seed_{args.seed}.csv"
     df.to_csv(output_file, index=False)
     print(f"Results saved to {output_file}")
+    
+    # Save individual agent wealth
+    agent_data = [{
+        'agent_id': a.id, 
+        'wealth': a.wealth,
+        'talent': a.talent,
+        'luck': a.luck,
+        'adaptability': a.adaptability
+    } for a in sim.agents if a.alive]
+    agent_df = pd.DataFrame(agent_data)
+    agent_output_file = f"simulation_results_seed_{args.seed}_agents.csv"
+    agent_df.to_csv(agent_output_file, index=False)
+    print(f"Agent data saved to {agent_output_file}")
 
 if __name__ == "__main__":
     main()
